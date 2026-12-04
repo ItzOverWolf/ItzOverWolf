@@ -29,7 +29,7 @@ Over 3+ years of building and releasing resources:
 | :---: | :---: | :---: |
 | **60,000+** | **2,000+** | **200+** |
 
-<sub>Across BuiltByBit, Polymart, Modrinth and McSets.</sub>
+<sub>Across BuiltByBit, Polymart and Modrinth</sub>
 
 ## 🛠️ Featured Projects
 
